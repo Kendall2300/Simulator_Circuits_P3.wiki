@@ -1,5 +1,4 @@
-##Ventana de inicio
-
+## Ventana de inicio
 La aplicación consta de una ventana principal, en la cual aparecen varios botones que guiarán y ejecutarán diferentes acciones al presionarlos.
 El primer botón que aparece es el de "Inserte el nombre del boton aquí"
 
