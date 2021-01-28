@@ -1,1 +1,1 @@
-![working](https://miro.medium.com/max/668/1*5Joz7mZ4k0lP2UX26H44vw.png)
+![Diagrama de arquitectura](https://i.pinimg.com/originals/24/00/cc/2400ccfa9822f464c7ace16cc9ced883.png)
