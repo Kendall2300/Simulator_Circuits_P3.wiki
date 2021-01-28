@@ -10,7 +10,7 @@ El botón "HELP" te muestra información sobre que se puede hacer o de que trata
 El botón "START" te lleva al inicio del emulador donde podrás construir tu circuito.
 
 ## Builder
-Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utilización de vario constructores. En este caso se utilizan para poder crear los controles de los diferentes jugadores.
+Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utilización de vario constructores. En este caso se utilizan para poder crear la fuente de poder y las resistencias.
 
 ## Listener
 Para poder conocer la ubición del puntero, se implementó un escucha que siempre está rastreando la posición del ratón, de esta forma podemos compararla y mostrar el nombre de las resistencias o nodos si es que el ratón esta encima de las mismas.
