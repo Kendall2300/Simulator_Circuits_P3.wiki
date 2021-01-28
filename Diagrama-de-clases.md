@@ -1,1 +1,1 @@
-![working](https://miro.medium.com/max/668/1*5Joz7mZ4k0lP2UX26H44vw.png)
+![Diagrama de clases](https://i.pinimg.com/originals/47/94/8d/47948dc494b1436cc9371731192837fd.png?epik=dj0yJnU9azY2YzcwLXJpMXFBZTZzSDFrZmo5VHIwelBFelZPRHgmcD0wJm49UERBcG85dW42dExIamtxVUUzVV90ZyZ0PUFBQUFBR0FUTFJj)
