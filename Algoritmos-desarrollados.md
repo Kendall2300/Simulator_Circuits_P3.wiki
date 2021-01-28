@@ -14,3 +14,6 @@ Para la creación y facilitar el desarrollo se decidio implementar builder que n
 
 ## Listener
 Para poder conocer la ubición del puntero, se implementó un escucha que siempre está rastreando la posición del ratón, de esta forma podemos compararla y mostrar el nombre de las resistencias o nodos si es que el ratón esta encima de las mismas.
+
+## Dijkstra
+Este algoritmo se utiliza para poder demostrar el camino de menor tensión que se posee de un nodo seleccionado a otro.
