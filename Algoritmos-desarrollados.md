@@ -1,10 +1,13 @@
 ## Ventana de inicio
 La aplicación consta de una ventana principal, en la cual aparecen varios botones que guiarán y ejecutarán diferentes acciones al presionarlos.
-El primer botón que aparece es el de "Inserte el nombre del boton aquí"
 
+El botón "creditos" te permite ver los miembros del equipo que trabajó en el desarrollo del proyecto.
 
-![working](https://miro.medium.com/max/668/1*5Joz7mZ4k0lP2UX26H44vw.png)
+El botón "EXIT" te permite salir del programa.
 
+El botón "HELP" te muestra información sobre que se puede hacer o de que trata el proyecto.
+
+El botón "START" te lleva al inicio del emulador donde podrás construir tu circuito.
 
 ## Builder
 Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utilización de vario constructores. En este caso se utilizan para poder crear los controles de los diferentes jugadores.
