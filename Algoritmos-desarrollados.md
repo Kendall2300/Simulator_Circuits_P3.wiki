@@ -3,7 +3,7 @@ La aplicación consta de una ventana principal, en la cual aparecen varios boton
 
 ![Menu](https://i.pinimg.com/originals/40/22/af/4022afd91f6adf2590077ee31f1dde32.png?epik=dj0yJnU9cVVXcjZyR2EyUzhjUFlTejVfbTVXR2hHUmFLNnBtT0ImcD0wJm49eWZTemNNbDVPdUpqQ0tuU3FLd1A2USZ0PUFBQUFBR0FVTXRB)
 
-## El botón "creditos" te permite ver los miembros del equipo que trabajó en el desarrollo del proyecto.
+## El botón "creditos" te permite ver los miembros del equipo que trabajó en el desarrollo del proyecto, la verión de python, verisón del programa, la institución, la carrera, el grupo, el año, el curso y el profesor encargado.
 ![Creditos](https://i.pinimg.com/originals/5e/fd/3f/5efd3fa9950dd5c301c8d8bd0cb99bdc.png?epik=dj0yJnU9Nmg0WURVMi1xRk5ERE5JWGhCc25SNC0xN3JEMnUxS3kmcD0wJm49bjBBaEk5SlRHOVNTOFR4c1ZMazNQdyZ0PUFBQUFBR0FVTXlJ)
 
 ## El botón "EXIT" te permite salir del programa. Sin embargo antes te pedirá confirmar que deseas abandonar la aplicación.
